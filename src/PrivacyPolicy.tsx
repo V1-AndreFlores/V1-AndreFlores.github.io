@@ -416,11 +416,11 @@ const listaMercadoFacilPolicy: PrivacyPolicyDefinition = {
 const financasEmDiaPolicy: PrivacyPolicyDefinition = {
   slug: 'financas-em-dia',
   appName: 'Finanças em Dia',
-  updatedAt: '16 de julho de 2026',
+  updatedAt: '13 de dezembro de 2026',
   summary:
-    'O Finanças em Dia não exige cadastro, não possui anúncios e mantém os dados financeiros informados pelo usuário armazenados localmente no dispositivo. O aplicativo não envia receitas, despesas, contas, saldos ou demais lançamentos para servidores do desenvolvedor.',
+    'O Finanças em Dia não exige cadastro, não possui anúncios e mantém os registros financeiros no dispositivo. A política também descreve os recursos previstos para a próxima atualização: backup externo, relatórios e planejamento habitacional. A consulta aos parâmetros públicos do programa Minha Casa, Minha Vida, quando disponível, não enviará os registros financeiros do usuário.',
   indexDescription:
-    'Política aplicável ao aplicativo de controle financeiro pessoal, receitas, despesas, contas e ciclos financeiros.',
+    'Política aplicável ao controle financeiro pessoal, aos recursos de backup e relatórios e ao planejamento habitacional previsto para a próxima atualização.',
   sections: [
     {
       title: '1. Identificação',
@@ -440,11 +440,16 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
             Para executar suas funções, o aplicativo permite que o próprio usuário registre dados
             relacionados à sua organização financeira pessoal, como:
           </p>
+          <p>Alguns dos recursos descritos nesta política serão disponibilizados somente em versões futuras. A política não implica que eles já estejam disponíveis na versão instalada.</p>
           <ul>
             <li>receitas, despesas e respectivos valores;</li>
             <li>datas, descrições, situações e categorias de lançamentos;</li>
             <li>contas, saldos iniciais e ciclos financeiros;</li>
             <li>recorrências, parcelas, filtros e preferências de visualização;</li>
+            <li>cartões identificados por nomes ou apelidos, limites, compras e faturas;</li>
+            <li>dívidas, empréstimos, rendimentos, descontos salariais e benefícios;</li>
+            <li>orçamentos, metas, contribuições e projeções financeiras;</li>
+            <li>valores e condições informados para simulações habitacionais;</li>
             <li>configurações de tema, notificações e proteção de acesso.</li>
           </ul>
           <p>
@@ -465,7 +470,7 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
             <li>nome, endereço, telefone ou documentos de identificação;</li>
             <li>e-mail ou senha de conta online;</li>
             <li>dados bancários para conexão com instituições financeiras;</li>
-            <li>número de cartão, credenciais bancárias ou dados de pagamento;</li>
+            <li>número completo de cartão, código de segurança, credenciais bancárias ou dados para iniciar pagamentos;</li>
             <li>identificadores para publicidade ou rastreamento.</li>
           </ul>
         </>
@@ -481,24 +486,105 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
             no ambiente Web/local, utiliza armazenamento local compatível com a aplicação.
           </p>
           <p>
-            Na versão atual, não existe sincronização em nuvem, conta remota ou banco de dados do
-            desenvolvedor contendo os registros financeiros do usuário.
+            Não existe sincronização financeira em nuvem oferecida pelo aplicativo, conta remota ou
+            banco de dados do desenvolvedor contendo os registros financeiros do usuário. O sistema
+            operacional pode oferecer recursos próprios de backup, sujeitos às suas configurações
+            e políticas.
           </p>
         </>
       ),
     },
     {
-      title: '5. Compartilhamento e transmissão',
+      title: '5. Compartilhamento, backup e relatórios',
       content: (
-        <p>
-          O aplicativo não transmite ou compartilha receitas, despesas, contas, saldos, categorias,
-          lançamentos ou configurações com o desenvolvedor, empresas de publicidade, plataformas de
-          análise, redes sociais ou provedores de dados.
-        </p>
+        <>
+          <p>
+            O desenvolvedor não recebe, vende ou compartilha os registros financeiros com
+            anunciantes, redes sociais, plataformas de análise ou instituições financeiras.
+          </p>
+          <p>
+            Quando os recursos de recuperação e exportação estiverem disponíveis, o usuário poderá
+            criar uma cópia interna de recuperação, exportar ou importar um backup externo
+            criptografado e gerar relatórios em PDF. A cópia interna permanece no dispositivo e
+            não possui criptografia adicional própria. O backup externo utiliza AES-256-GCM e
+            requer uma chave de recuperação mantida pelo usuário, separadamente do arquivo.
+            A chave e o PIN não integram o arquivo de backup externo.
+          </p>
+          <p>
+            O PDF pode conter informações financeiras legíveis e não é criptografado pelo
+            aplicativo. O usuário escolhe os dados a exportar e, mediante confirmação, o destino
+            do compartilhamento no sistema operacional. Não há envio automático desses arquivos
+            pelo aplicativo. Serviços de armazenamento ou outros destinatários escolhidos pelo
+            usuário tratam os arquivos conforme suas próprias políticas.
+          </p>
+          <p>
+            Arquivos temporários de exportação são mantidos em armazenamento privado do aplicativo
+            e sujeitos à limpeza. Cópias salvas ou compartilhadas fora do aplicativo permanecem
+            sob controle do usuário e dos respectivos destinatários.
+          </p>
+        </>
       ),
     },
     {
-      title: '6. Publicidade, análise e rastreamento',
+      title: '6. Atualização de parâmetros públicos e planejamento habitacional',
+      content: (
+        <>
+          <p>
+            A próxima atualização prevê um simulador habitacional independente. Quando esse recurso
+            estiver disponível, o aplicativo poderá consultar por HTTPS um arquivo JSON público
+            hospedado no GitHub Pages para obter regras, faixas de renda, taxas e limites do
+            programa Minha Casa, Minha Vida. A consulta será destinada exclusivamente à atualização
+            desses parâmetros, sem cadastro ou autenticação.
+          </p>
+          <p>
+            Renda, despesas, dívidas, saldos, localização informada para simulação, resultados
+            e demais registros financeiros não serão enviados nessa consulta. Os cálculos serão
+            executados localmente e os parâmetros públicos poderão ser armazenados no dispositivo
+            para uso sem conexão.
+          </p>
+          <p>
+            O GitHub Pages registra o endereço IP dos visitantes para fins de segurança. O provedor
+            também pode tratar informações técnicas da conexão, como data, horário e cabeçalhos da
+            requisição, conforme sua{' '}
+            <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
+              Política de Privacidade
+            </a>. O aplicativo não utilizará a consulta para publicidade, rastreamento ou criação
+            de perfis financeiros. O acesso a esta página de privacidade também está sujeito ao
+            tratamento técnico do provedor de hospedagem.
+          </p>
+          <p>
+            O Finanças em Dia é independente e não representa a Caixa Econômica Federal, o Governo
+            Federal ou qualquer instituição financeira. As simulações serão estimativas de
+            planejamento, não propostas oficiais, concessões de crédito ou garantias de aprovação.
+            Não haverá consulta a cadastros de crédito, envio de propostas ou integração bancária.
+          </p>
+          <p>Fontes oficiais dos parâmetros:</p>
+          <ul>
+            <li>
+              <a href="https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/mcmv-fgts">
+                Ministério das Cidades — linha financiada do Minha Casa, Minha Vida
+              </a>;
+            </li>
+            <li>
+              <a href="https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/minha-casa-minha-vida-classe-media/minha-casa-minha-vida-classe-media-1">
+                Ministério das Cidades — Minha Casa, Minha Vida Classe Média
+              </a>;
+            </li>
+            <li>
+              <a href="https://www.caixa.gov.br/voce/habitacao/financiamento-de-imoveis/Paginas/default.aspx">
+                Caixa — financiamento habitacional
+              </a>.
+            </li>
+          </ul>
+          <p>
+            Ao acessar links externos, inclusive o simulador oficial, o usuário será direcionado
+            ao serviço de terceiros, sujeito às respectivas políticas de privacidade.
+          </p>
+        </>
+      ),
+    },
+    {
+      title: '7. Publicidade, análise e rastreamento',
       content: (
         <>
           <p>Na versão atual, o aplicativo não utiliza serviços de:</p>
@@ -514,7 +600,7 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
       ),
     },
     {
-      title: '7. Notificações locais',
+      title: '8. Notificações locais',
       content: (
         <>
           <p>
@@ -533,7 +619,7 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
       ),
     },
     {
-      title: '8. Biometria e PIN',
+      title: '9. Biometria e PIN',
       content: (
         <>
           <p>
@@ -550,17 +636,20 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
       ),
     },
     {
-      title: '9. Permissões do dispositivo',
+      title: '10. Permissões do dispositivo',
       content: (
         <p>
-          O aplicativo utiliza somente permissões relacionadas às funcionalidades disponibilizadas,
-          como notificações e autenticação local. Ele não precisa acessar contatos, localização,
-          câmera ou microfone para executar suas funções principais.
+          O aplicativo utiliza recursos relacionados às funcionalidades disponibilizadas, como
+          notificações e autenticação local. Quando disponíveis, a importação e o compartilhamento
+          de arquivos utilizam os seletores do sistema, sem exigir acesso amplo ao armazenamento.
+          A consulta a parâmetros públicos utilizará a internet. O aplicativo não precisa acessar
+          contatos, localização do dispositivo, câmera ou microfone para executar suas funções
+          principais.
         </p>
       ),
     },
     {
-      title: '10. Segurança e responsabilidade do usuário',
+      title: '11. Segurança e responsabilidade do usuário',
       content: (
         <>
           <p>
@@ -569,15 +658,16 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
             sistema operacional e controle de acesso físico.
           </p>
           <p>
-            O usuário deve manter o dispositivo protegido e evitar compartilhar seu PIN. O
-            aplicativo é desenvolvido seguindo práticas destinadas a reduzir acessos indevidos e
-            exposição acidental dos dados locais.
+            O PIN e a biometria controlam o acesso ao aplicativo e não representam, por si sós,
+            criptografia adicional de todo o banco de dados. O usuário deve proteger o dispositivo,
+            manter a chave de recuperação do backup separada do arquivo e evitar compartilhar seu
+            PIN ou relatórios com destinatários não autorizados.
           </p>
         </>
       ),
     },
     {
-      title: '11. Retenção e exclusão',
+      title: '12. Retenção e exclusão',
       content: (
         <>
           <p>
@@ -585,15 +675,20 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
             por meio das funções disponíveis no aplicativo.
           </p>
           <p>
-            A redefinição dos dados locais e a desinstalação do aplicativo normalmente removem as
-            informações associadas, conforme o comportamento do sistema operacional. Não existe uma
-            conta remota ou base de dados financeira do desenvolvedor que precise ser excluída.
+            Quando disponíveis, a limpeza parcial e a restauração de fábrica permitem remover
+            registros financeiros, e a cópia de recuperação interna pode ser excluída separadamente.
+            A restauração de fábrica remove também a cópia interna, conforme os avisos do aplicativo.
+            A desinstalação normalmente remove os dados locais, conforme o sistema operacional.
+            Backups externos, PDFs compartilhados e cópias mantidas pelo sistema ou por terceiros
+            não são necessariamente removidos por essas operações e devem ser gerenciados pelo
+            usuário nos respectivos destinos. Não existe conta remota ou base financeira do
+            desenvolvedor a excluir.
           </p>
         </>
       ),
     },
     {
-      title: '12. Serviços da plataforma',
+      title: '13. Serviços da plataforma',
       content: (
         <p>
           A loja de aplicativos e o sistema operacional podem tratar informações técnicas conforme
@@ -604,7 +699,7 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
       ),
     },
     {
-      title: '13. Privacidade de crianças',
+      title: '14. Privacidade de crianças',
       content: (
         <p>
           O aplicativo não é direcionado especificamente a crianças e não coleta intencionalmente
@@ -613,7 +708,7 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
       ),
     },
     {
-      title: '14. Alterações nesta política',
+      title: '15. Alterações nesta política',
       content: (
         <p>
           Esta Política de Privacidade poderá ser atualizada para refletir mudanças no aplicativo,
@@ -623,10 +718,15 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
       ),
     },
     {
-      title: '15. Contato',
+      title: '16. Contato',
       content: (
         <>
-          <p>Para dúvidas ou solicitações relacionadas à privacidade:</p>
+          <p>Para dúvidas ou solicitações relacionadas à privacidade, inclusive ao exercício de
+            direitos previstos na legislação aplicável, utilize o contato abaixo. O desenvolvedor
+            não tem acesso aos registros locais; não envie PIN, chaves de recuperação ou documentos
+            financeiros por e-mail. Informações encaminhadas voluntariamente no contato são usadas
+            para atender à solicitação e mantidas pelo tempo necessário a esse atendimento e ao
+            cumprimento de obrigações legais aplicáveis.</p>
           <p>
             <strong>Desenvolvedor:</strong> André Flores
             <br />

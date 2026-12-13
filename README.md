@@ -10,6 +10,14 @@ Site pessoal e portfólio profissional desenvolvido com React, TypeScript e Vite
 - Lista de Mercado Fácil: `https://v1-andreflores.github.io/politica-de-privacidade/lista-de-mercado-facil/`
 - Finanças em Dia: `https://v1-andreflores.github.io/politica-de-privacidade/financas-em-dia/`
 
+## Parâmetros públicos do Finanças em Dia
+
+- URL: `https://v1-andreflores.github.io/financas-em-dia/configuracoes/mcmv.json`
+- Fonte no projeto: `public/financas-em-dia/configuracoes/mcmv.json` (copiada pelo Vite para `dist` sem transformação).
+- O arquivo contém apenas regras públicas da linha financiada urbana do Minha Casa, Minha Vida. Não incluir registros pessoais, credenciais, scripts ou configurações privadas.
+- Revisar as fontes oficiais antes de alterar os valores; incrementar `revision` em toda alteração, atualizar as datas de revisão e preservar `schemaVersion` enquanto o contrato permanecer compatível. Manter valores em centavos e taxas em pontos-base. As datas são de controle da configuração, não vigência jurídica das normas.
+- Validar o JSON e o build antes de publicar. O aplicativo ainda não realiza a consulta remota; a política distingue os recursos previstos dos atualmente disponíveis.
+
 ## Executar localmente
 
 ```bash
