@@ -249,6 +249,15 @@ h3 {
   gap: 14px;
 }
 
+.project-actions {
+  flex-wrap: nowrap;
+}
+
+.project-actions .button {
+  min-width: 0;
+  text-align: center;
+}
+
 .button {
   min-height: 48px;
   display: inline-flex;

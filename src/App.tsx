@@ -262,26 +262,26 @@ function App() {
                 <div className="project-meta">
                   <span>Aplicativo mobile</span>
                 </div>
-                <h3>Coruja — Sobre filmes e séries</h3>
+                <h3>Coruja - Sobre filmes e séries</h3>
                 <p>
-                  Aplicativo para descobrir filmes e séries, consultar detalhes,
+                  Aplicativo gratuito para descobrir filmes e séries, consultar detalhes,
                   elenco, trailers e disponibilidade nas principais plataformas
                   de streaming no Brasil.
                 </p>
                 <ul className="project-features">
-                  <li>React Native, Expo, TypeScript e Expo Router</li>
-                  <li>Catálogo, busca e detalhes integrados à API TMDB</li>
+                  <li>Catálogo de filmes e séries, tendências e lançamentos</li>
                   <li>Busca por títulos e pessoas, com filtros de streaming</li>
-                  <li>Favoritos, Quero Assistir e histórico armazenados localmente</li>
+                  <li>Sinopses, elenco, trailers e onde assistir no Brasil</li>
+                  <li>Favoritos, lista Quero Assistir e histórico local</li>
                 </ul>
                 <div className="project-actions">
                   <a
                     className="button button-primary"
-                    href="https://github.com/V1-AndreFlores/coruja-app"
+                    href="https://play.google.com/store/apps/details?id=br.app.andreflores.coruja"
                     target="_blank"
                     rel="noreferrer"
                   >
-                    Ver repositório
+                    Disponível no Google Play
                   </a>
                   <a
                     className="button button-secondary"
@@ -301,7 +301,7 @@ function App() {
                 <img
                   className="project-image"
                   src="/financas-em-dia-portfolio.png"
-                  alt="Apresentação do aplicativo Finanças em Dia"
+                  alt="Apresentação do aplicativo Finanças em Dia com a nova interface e dados fictícios"
                 />
               </div>
               <div className="project-content">
@@ -310,25 +310,24 @@ function App() {
                 </div>
                 <h3>Finanças em Dia</h3>
                 <p>
-                  Aplicativo offline-first para controle financeiro pessoal, com
-                  gestão de receitas e despesas, ciclos financeiros, contas,
-                  recorrências, parcelamentos, filtros avançados e suporte a
-                  tema claro e escuro.
+                  Aplicativo gratuito para organizar as finanças pessoais,
+                  acompanhar saldos atuais e previstos e planejar compromissos.
+                  Funciona offline, sem cadastro obrigatório ou anúncios.
                 </p>
                 <ul className="project-features">
-                  <li>React Native, Expo e TypeScript</li>
-                  <li>Redux Toolkit, AsyncStorage e SQLite</li>
-                  <li>Clean Architecture adaptada para mobile</li>
-                  <li>Ciclos, recorrências, parcelamentos e notificações</li>
+                  <li>Receitas, despesas, recorrências e análise por categoria</li>
+                  <li>Contas, cartões de crédito, faturas, dívidas e empréstimos</li>
+                  <li>Saúde financeira e planejamento da casa própria</li>
+                  <li>Extratos em PDF, backup criptografado e proteção de acesso</li>
                 </ul>
                 <div className="project-actions">
                   <a
                     className="button button-primary"
-                    href="https://github.com/V1-AndreFlores/financas-em-dia"
+                    href="https://play.google.com/store/apps/details?id=com.andreflores.financasemdia"
                     target="_blank"
                     rel="noreferrer"
                   >
-                    Ver repositório
+                    Disponível no Google Play
                   </a>
                   <a
                     className="button button-secondary"
@@ -354,25 +353,25 @@ function App() {
                 </div>
                 <h3>Lista de Mercado Fácil</h3>
                 <p>
-                  Aplicativo offline-first para organizar compras por setores e
+                  Aplicativo gratuito para organizar compras por setores e
                   corredores de supermercados, com cadastro de mercados,
                   histórico, preferências locais e suporte a tema claro e
                   escuro.
                 </p>
                 <ul className="project-features">
-                  <li>React Native, Expo e TypeScript</li>
-                  <li>Redux Toolkit, AsyncStorage e SQLite</li>
-                  <li>Clean Architecture adaptada para mobile</li>
-                  <li>Sem login obrigatório, anúncios ou monetização</li>
+                  <li>Organização de compras por setores e corredores</li>
+                  <li>Cadastro de supermercados e roteiros personalizados</li>
+                  <li>Controle de quantidades, preços e totais da compra</li>
+                  <li>Histórico de compras e funcionamento offline</li>
                 </ul>
                 <div className="project-actions">
                   <a
                     className="button button-primary"
-                    href="https://github.com/V1-AndreFlores/lista-mercado-facil"
+                    href="https://play.google.com/store/apps/details?id=com.andre.alves.listamercadofacil"
                     target="_blank"
                     rel="noreferrer"
                   >
-                    Ver repositório
+                    Disponível no Google Play
                   </a>
                   <a
                     className="button button-secondary"

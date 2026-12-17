@@ -416,11 +416,11 @@ const listaMercadoFacilPolicy: PrivacyPolicyDefinition = {
 const financasEmDiaPolicy: PrivacyPolicyDefinition = {
   slug: 'financas-em-dia',
   appName: 'Finanças em Dia',
-  updatedAt: '13 de dezembro de 2026',
+  updatedAt: '17 de dezembro de 2026',
   summary:
-    'O Finanças em Dia não exige cadastro, não possui anúncios e mantém os registros financeiros no dispositivo. A política também descreve os recursos previstos para a próxima atualização: backup externo, relatórios e planejamento habitacional. A consulta aos parâmetros públicos do programa Minha Casa, Minha Vida, quando disponível, não enviará os registros financeiros do usuário.',
+    'O Finanças em Dia não exige cadastro, não apresenta anúncios e mantém os registros financeiros no dispositivo. O usuário pode proteger o acesso, gerar extratos e exportar backups criptografados. A consulta aos parâmetros públicos do Minha Casa, Minha Vida não envia registros financeiros ao provedor.',
   indexDescription:
-    'Política aplicável ao controle financeiro pessoal, aos recursos de backup e relatórios e ao planejamento habitacional previsto para a próxima atualização.',
+    'Política aplicável à organização financeira pessoal, proteção de acesso, backups, extratos e planejamento habitacional.',
   sections: [
     {
       title: '1. Identificação',
@@ -440,7 +440,7 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
             Para executar suas funções, o aplicativo permite que o próprio usuário registre dados
             relacionados à sua organização financeira pessoal, como:
           </p>
-          <p>Alguns dos recursos descritos nesta política serão disponibilizados somente em versões futuras. A política não implica que eles já estejam disponíveis na versão instalada.</p>
+          <p>Esta política abrange as funcionalidades do aplicativo. A disponibilidade de cada recurso depende da versão instalada.</p>
           <ul>
             <li>receitas, despesas e respectivos valores;</li>
             <li>datas, descrições, situações e categorias de lançamentos;</li>
@@ -487,9 +487,10 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
           </p>
           <p>
             Não existe sincronização financeira em nuvem oferecida pelo aplicativo, conta remota ou
-            banco de dados do desenvolvedor contendo os registros financeiros do usuário. O sistema
-            operacional pode oferecer recursos próprios de backup, sujeitos às suas configurações
-            e políticas.
+            banco de dados do desenvolvedor contendo os registros financeiros do usuário. No Android,
+            o backup automático de dados do aplicativo está desabilitado na configuração da nova
+            versão. Recursos de transferência ou cópia mantidos pelo sistema operacional
+            podem depender do dispositivo, da versão do sistema e de suas próprias políticas.
           </p>
         </>
       ),
@@ -503,9 +504,8 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
             anunciantes, redes sociais, plataformas de análise ou instituições financeiras.
           </p>
           <p>
-            Quando os recursos de recuperação e exportação estiverem disponíveis, o usuário poderá
-            criar uma cópia interna de recuperação, exportar ou importar um backup externo
-            criptografado e gerar relatórios em PDF. A cópia interna permanece no dispositivo e
+            O usuário pode criar uma cópia interna de recuperação, exportar ou importar um backup
+            externo criptografado e gerar relatórios em PDF, nos recursos disponíveis em sua versão. A cópia interna permanece no dispositivo e
             não possui criptografia adicional própria. O backup externo utiliza AES-256-GCM e
             requer uma chave de recuperação mantida pelo usuário, separadamente do arquivo.
             A chave e o PIN não integram o arquivo de backup externo.
@@ -530,16 +530,16 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
       content: (
         <>
           <p>
-            A próxima atualização prevê um simulador habitacional independente. Quando esse recurso
-            estiver disponível, o aplicativo poderá consultar por HTTPS um arquivo JSON público
-            hospedado no GitHub Pages para obter regras, faixas de renda, taxas e limites do
-            programa Minha Casa, Minha Vida. A consulta será destinada exclusivamente à atualização
-            desses parâmetros, sem cadastro ou autenticação.
+            O simulador habitacional independente pode consultar, por HTTPS, um arquivo JSON
+            público hospedado no GitHub Pages para obter regras, faixas de renda, taxas e limites
+            do programa Minha Casa, Minha Vida. A requisição é destinada à atualização desses
+            parâmetros, sem cadastro ou autenticação. A consulta pode ocorrer automaticamente
+            conforme a validade da configuração em cache ou quando o usuário solicita sua atualização.
           </p>
           <p>
-            Renda, despesas, dívidas, saldos, localização informada para simulação, resultados
-            e demais registros financeiros não serão enviados nessa consulta. Os cálculos serão
-            executados localmente e os parâmetros públicos poderão ser armazenados no dispositivo
+            Renda, despesas, dívidas, saldos, município informado para simulação, resultados
+            e demais registros financeiros não são enviados nessa consulta. Os cálculos são
+            executados localmente e os parâmetros públicos podem ser armazenados no dispositivo
             para uso sem conexão.
           </p>
           <p>
@@ -548,15 +548,15 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
             requisição, conforme sua{' '}
             <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
               Política de Privacidade
-            </a>. O aplicativo não utilizará a consulta para publicidade, rastreamento ou criação
+            </a>. O aplicativo não utiliza a consulta para publicidade, rastreamento ou criação
             de perfis financeiros. O acesso a esta página de privacidade também está sujeito ao
             tratamento técnico do provedor de hospedagem.
           </p>
           <p>
             O Finanças em Dia é independente e não representa a Caixa Econômica Federal, o Governo
-            Federal ou qualquer instituição financeira. As simulações serão estimativas de
+            Federal ou qualquer instituição financeira. As simulações são estimativas de
             planejamento, não propostas oficiais, concessões de crédito ou garantias de aprovação.
-            Não haverá consulta a cadastros de crédito, envio de propostas ou integração bancária.
+            Não há consulta a cadastros de crédito, envio de propostas ou integração bancária.
           </p>
           <p>Fontes oficiais dos parâmetros:</p>
           <ul>
@@ -587,7 +587,7 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
       title: '7. Publicidade, análise e rastreamento',
       content: (
         <>
-          <p>Na versão atual, o aplicativo não utiliza serviços de:</p>
+          <p>O aplicativo não utiliza serviços de:</p>
           <ul>
             <li>publicidade ou personalização de anúncios;</li>
             <li>rastreamento entre aplicativos ou sites;</li>
@@ -629,8 +629,9 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
           </p>
           <p>
             O aplicativo recebe apenas o resultado da autenticação fornecido pelo sistema. Quando o
-            usuário optar por PIN, a informação de proteção permanece no armazenamento seguro do
-            próprio dispositivo e não é enviada ao desenvolvedor.
+            usuário optar por PIN, o aplicativo armazena localmente um hash do PIN com valor
+            aleatório associado, usando o armazenamento seguro do sistema no Android e iOS.
+            O PIN em texto simples não é armazenado nem enviado ao desenvolvedor.
           </p>
         </>
       ),
@@ -640,9 +641,9 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
       content: (
         <p>
           O aplicativo utiliza recursos relacionados às funcionalidades disponibilizadas, como
-          notificações e autenticação local. Quando disponíveis, a importação e o compartilhamento
-          de arquivos utilizam os seletores do sistema, sem exigir acesso amplo ao armazenamento.
-          A consulta a parâmetros públicos utilizará a internet. O aplicativo não precisa acessar
+          notificações e autenticação local. A importação e o compartilhamento de arquivos
+          utilizam os seletores do sistema, sem exigir acesso amplo ao armazenamento.
+          A consulta a parâmetros públicos utiliza a internet. O aplicativo não precisa acessar
           contatos, localização do dispositivo, câmera ou microfone para executar suas funções
           principais.
         </p>
@@ -675,8 +676,9 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
             por meio das funções disponíveis no aplicativo.
           </p>
           <p>
-            Quando disponíveis, a limpeza parcial e a restauração de fábrica permitem remover
-            registros financeiros, e a cópia de recuperação interna pode ser excluída separadamente.
+            Em Ajustes, na seção Backup e restauração, o gerenciamento avançado de dados oferece
+            recursos de limpeza parcial e restauração de fábrica para remover registros financeiros.
+            A cópia de recuperação interna pode ser excluída separadamente.
             A restauração de fábrica remove também a cópia interna, conforme os avisos do aplicativo.
             A desinstalação normalmente remove os dados locais, conforme o sistema operacional.
             Backups externos, PDFs compartilhados e cópias mantidas pelo sistema ou por terceiros
@@ -702,8 +704,8 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
       title: '14. Privacidade de crianças',
       content: (
         <p>
-          O aplicativo não é direcionado especificamente a crianças e não coleta intencionalmente
-          dados pessoais de usuários de nenhuma idade.
+          O aplicativo é voltado à organização financeira pessoal e não é direcionado
+          especificamente a crianças. Não solicita cadastro nem dados de identificação de crianças.
         </p>
       ),
     },
