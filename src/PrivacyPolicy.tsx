@@ -416,11 +416,11 @@ const listaMercadoFacilPolicy: PrivacyPolicyDefinition = {
 const financasEmDiaPolicy: PrivacyPolicyDefinition = {
   slug: 'financas-em-dia',
   appName: 'Finanças em Dia',
-  updatedAt: '17 de dezembro de 2026',
+  updatedAt: '18 de dezembro de 2026',
   summary:
-    'O Finanças em Dia não exige cadastro, não apresenta anúncios e mantém os registros financeiros no dispositivo. O usuário pode proteger o acesso, gerar extratos e exportar backups criptografados. A consulta aos parâmetros públicos do Minha Casa, Minha Vida não envia registros financeiros ao provedor.',
+    'O Finanças em Dia não exige cadastro, não apresenta anúncios e mantém os registros financeiros no dispositivo. O usuário pode proteger o acesso, gerar extratos e exportar backups criptografados. As consultas aos parâmetros públicos do Minha Casa, Minha Vida e às atualizações do aplicativo pela Google Play não enviam registros financeiros aos respectivos provedores.',
   indexDescription:
-    'Política aplicável à organização financeira pessoal, proteção de acesso, backups, extratos e planejamento habitacional.',
+    'Política aplicável à organização financeira pessoal, proteção de acesso, backups, extratos, planejamento habitacional e atualização do aplicativo.',
   sections: [
     {
       title: '1. Identificação',
@@ -533,8 +533,10 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
             O simulador habitacional independente pode consultar, por HTTPS, um arquivo JSON
             público hospedado no GitHub Pages para obter regras, faixas de renda, taxas e limites
             do programa Minha Casa, Minha Vida. A requisição é destinada à atualização desses
-            parâmetros, sem cadastro ou autenticação. A consulta pode ocorrer automaticamente
-            conforme a validade da configuração em cache ou quando o usuário solicita sua atualização.
+            parâmetros, sem cadastro ou autenticação. Ao acessar o simulador, a consulta pode ocorrer
+            automaticamente conforme a validade da configuração em cache ou quando o usuário
+            solicita sua atualização. A requisição não inclui credenciais, parâmetros de simulação
+            ou conteúdo financeiro.
           </p>
           <p>
             Renda, despesas, dívidas, saldos, município informado para simulação, resultados
@@ -549,8 +551,9 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
             <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
               Política de Privacidade
             </a>. O aplicativo não utiliza a consulta para publicidade, rastreamento ou criação
-            de perfis financeiros. O acesso a esta página de privacidade também está sujeito ao
-            tratamento técnico do provedor de hospedagem.
+            de perfis financeiros. A retenção dos registros técnicos pelo GitHub segue as práticas
+            do provedor, sem prazo específico controlado pelo aplicativo. O acesso a esta página
+            de privacidade também está sujeito ao tratamento técnico do provedor de hospedagem.
           </p>
           <p>
             O Finanças em Dia é independente e não representa a Caixa Econômica Federal, o Governo
@@ -643,8 +646,9 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
           O aplicativo utiliza recursos relacionados às funcionalidades disponibilizadas, como
           notificações e autenticação local. A importação e o compartilhamento de arquivos
           utilizam os seletores do sistema, sem exigir acesso amplo ao armazenamento.
-          A consulta a parâmetros públicos utiliza a internet. O aplicativo não precisa acessar
-          contatos, localização do dispositivo, câmera ou microfone para executar suas funções
+          A consulta a parâmetros públicos e a verificação de atualizações pela Google Play
+          utilizam a internet. O aplicativo não precisa acessar contatos, localização do
+          dispositivo, câmera ou microfone para executar suas funções
           principais.
         </p>
       ),
@@ -686,18 +690,57 @@ const financasEmDiaPolicy: PrivacyPolicyDefinition = {
             usuário nos respectivos destinos. Não existe conta remota ou base financeira do
             desenvolvedor a excluir.
           </p>
+          <p>
+            Os registros técnicos tratados pelo GitHub e pela Google Play seguem as práticas
+            de retenção e exclusão dos respectivos serviços, descritas nas seções 6 e 13.
+            A limpeza dos dados locais não apaga automaticamente registros mantidos por esses
+            provedores. O canal de contato desta política permanece disponível para dúvidas
+            e solicitações relacionadas à privacidade.
+          </p>
         </>
       ),
     },
     {
-      title: '13. Serviços da plataforma',
+      title: '13. Serviços da plataforma e atualizações do aplicativo',
       content: (
-        <p>
-          A loja de aplicativos e o sistema operacional podem tratar informações técnicas conforme
-          suas próprias políticas, por exemplo para instalação, atualização, segurança e diagnóstico
-          da plataforma. Esse tratamento é realizado pelos respectivos provedores e não corresponde
-          à coleta de dados financeiros pelo aplicativo ou pelo desenvolvedor.
-        </p>
+        <>
+          <p>
+            A loja de aplicativos e o sistema operacional podem tratar informações técnicas conforme
+            suas próprias políticas, por exemplo para instalação, atualização, segurança e diagnóstico
+            da plataforma. Esse tratamento é realizado pelos respectivos provedores e não corresponde
+            à coleta de dados financeiros pelo desenvolvedor.
+          </p>
+          <p>
+            A partir da versão 1.2.1, em dispositivos Android compatíveis com a Google Play,
+            o aplicativo utiliza o serviço Play In-App Updates para consultar a disponibilidade
+            de novas versões. A consulta pode ocorrer automaticamente ao abrir ou retomar o
+            aplicativo em primeiro plano, após o desbloqueio quando configurado. Também pode ser
+            solicitada em Ajustes, pela opção Verificar atualizações. A consulta automática não
+            possui uma opção de desativação própria no aplicativo.
+          </p>
+          <p>
+            Segundo a documentação do Google, o serviço processa metadados técnicos do dispositivo,
+            a versão do aplicativo e a lista de módulos e pacotes de recursos instalados para
+            determinar se existe uma atualização disponível e estimar seu tamanho. A consulta não
+            envia registros financeiros, valores de simulação, backups, chaves de recuperação,
+            PIN ou dados biométricos. O download e a instalação são gerenciados pela Google Play
+            mediante a confirmação do usuário no fluxo de atualização.
+          </p>
+          <p>
+            Conforme informado pelo Google, os dados desse serviço são criptografados, não são
+            repassados a terceiros pelo serviço e são excluídos após um período de retenção fixo,
+            cuja duração não é especificada na documentação pública do SDK. Esse processamento
+            não é utilizado pelo aplicativo para publicidade, rastreamento ou análise
+            comportamental. Consulte a{' '}
+            <a href="https://policies.google.com/privacy?hl=pt-BR">
+              Política de Privacidade do Google
+            </a>{' '}
+            e a{' '}
+            <a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety">
+              documentação de segurança dos dados do Play In-App Updates
+            </a>.
+          </p>
+        </>
       ),
     },
     {
